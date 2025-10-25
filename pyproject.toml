@@ -103,7 +103,7 @@ include = ["mcpuniverse*"]
 mcpuniverse = [
     "agent/configs/*",
     "app/db/migration/*", 
-    "benchmark/configs/*",
+    "benchmark/configs/**/*",
     "dashboard/static/*",
     "dashboard/templates/*",
     "mcp/configs/*"
